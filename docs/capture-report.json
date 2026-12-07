@@ -1,0 +1,30 @@
+{
+  "source": "http://127.0.0.1:8765/",
+  "captureMode": "Chrome DevTools against the locally served Safra Field site; lazy images were forced eager, decoded and checked before capture",
+  "capturedAt": "2026-12-04",
+  "localImageLoadCheck": {
+    "desktop": {"loaded": 61, "total": 61, "viewport": [1280, 972], "deviceScaleFactor": 1},
+    "mobileHero": {"loaded": 61, "total": 61, "viewport": [390, 844], "deviceScaleFactor": 3},
+    "mobileFeatures": {"loaded": 61, "total": 61, "viewport": [390, 844], "scrollY": 3587, "deviceScaleFactor": 3}
+  },
+  "captures": [
+    {"file": "desktop-hero.png", "size": [1920, 1080], "source": "local HTTP", "role": "wide hero reference"},
+    {"file": "desktop-hero-4k.png", "size": [3840, 2160], "source": "local HTTP", "role": "high resolution hero reference"},
+    {"file": "desktop-laptop-screen.jpg", "size": [1280, 972], "source": "local HTTP", "viewport": [1280, 972], "deviceScaleFactor": 1, "role": "real Safra landing page texture fitted to the photographed laptop display"},
+    {"file": "section-demo.png", "source": "local HTTP", "selector": "#como-funciona", "imagesLoaded": true},
+    {"file": "section-modules.png", "source": "local HTTP", "selector": "#problema", "imagesLoaded": true},
+    {"file": "section-compare.png", "source": "local HTTP", "selector": "#comparacao", "imagesLoaded": true},
+    {"file": "mobile-hero-local.png", "size": [1170, 2532], "source": "local HTTP", "viewport": [390, 844], "deviceScaleFactor": 3, "imagesLoaded": true},
+    {"file": "mobile-features-local.png", "size": [1170, 2532], "source": "local HTTP", "viewport": [390, 844], "scrollY": 3587, "selector": ".resources", "deviceScaleFactor": 3, "imagesLoaded": true}
+  ],
+  "excludedFromFinalComposition": [
+    {"file": "desktop-scroll-composite.png", "reason": "old stitched capture includes empty benefit-card image slots; no longer used in any scene"},
+    {"file": "section-benefits.png", "reason": "lazy images were not loaded in the original capture; no longer used in any scene"},
+    {"file": "desktop-full-page.png", "reason": "raw full-page capture left intersection-triggered content empty; kept for audit only"}
+  ],
+  "limitations": [
+    "The capture script could not launch a second Chrome process in this Windows sandbox (spawn EPERM). Updated capture-website.mjs is retained for environments where Playwright can launch Chromium.",
+    "All screenshots used in the revised scenes were captured from the locally served site at http://127.0.0.1:8765/. No file:// navigation was used.",
+    "A live comparison with the published site was unavailable under the current network restriction."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "merco-safra-field-reel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.9.0",
+  "scripts": {
+    "dev": "node node_modules/@remotion/cli/remotion-cli.js studio src/index.ts --rspack --disable-git-source",
+    "typecheck": "node node_modules/typescript/bin/tsc --noEmit",
+    "serve": "node scripts/serve-capture-site.mjs",
+    "capture": "node scripts/capture-website.mjs",
+    "render:60": "node node_modules/@remotion/cli/remotion-cli.js render src/index.ts Safra60 out/merco-safra-field-reel-60fps.mp4 --codec=h264 --audio-codec=aac --pixel-format=yuv420p --rspack",
+    "render:30": "node node_modules/@remotion/cli/remotion-cli.js render src/index.ts Safra30 out/merco-safra-field-reel-30fps.mp4 --codec=h264 --audio-codec=aac --pixel-format=yuv420p --rspack",
+    "render:no-music": "node node_modules/@remotion/cli/remotion-cli.js render src/index.ts SafraNoMusic out/merco-safra-field-no-music.mp4 --codec=h264 --audio-codec=aac --pixel-format=yuv420p --rspack",
+    "render:4k": "node node_modules/@remotion/cli/remotion-cli.js render src/index.ts Safra4K out/merco-safra-field-master-4k.mp4 --codec=h264 --audio-codec=aac --pixel-format=yuv420p --rspack",
+    "render:cover": "node node_modules/@remotion/cli/remotion-cli.js still src/index.ts SafraCover out/merco-safra-field-cover.png --frame=1860 --rspack",
+    "validate": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/validate-render.ps1"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "@remotion/media": "4.0.539",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@rspack/core": "1.7.11",
+    "@types/node": "22.10.2",
+    "@types/react": "19.3.0",
+    "playwright": "1.55.0",
+    "typescript": "5.9.3"
+  }
+}
